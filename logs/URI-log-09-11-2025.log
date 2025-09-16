@@ -1,0 +1,93 @@
+2025-09-11 21:22:53.2555|INFO|GlobalFuncs|Attempting to install URI.
+2025-09-11 21:23:32.0878|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:23:43.8499|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:23:43.8824|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:23:43.9049|INFO|GlobalFuncs|Launching Game...
+2025-09-11 21:24:09.7222|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:24:11.3404|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:24:11.3842|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:24:11.4132|INFO|GlobalFuncs|Launching Game...
+2025-09-11 21:24:53.3910|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:24:58.5425|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:24:58.6068|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:24:58.6255|INFO|GlobalFuncs|Launching Game...
+2025-09-11 21:24:58.6413|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Could not find client exe file. Your client must have a .exe file to function.
+2025-09-11 21:24:58.6683|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at GlobalFuncs.GenerateDefaultClientInfo(String path)
+   at GlobalFuncs.ReadClientValues(String ClientName, Boolean initial)
+2025-09-11 21:24:58.6683|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.IO.IOException: Could not find client exe file. Your client must have a .exe file to function.
+   at GlobalFuncs.GenerateDefaultClientInfo(String path)
+   at GlobalFuncs.ReadClientValues(String ClientName, Boolean initial)
+2025-09-11 21:24:58.7084|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+2025-09-11 21:24:58.7240|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:24:58.7240|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.IO.DirectoryNotFoundException: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:24:58.7240|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Object reference not set to an instance of an object.
+2025-09-11 21:24:58.7240|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at GlobalFuncs.ChangeGameSettings(String ClientName)
+2025-09-11 21:24:58.7240|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.NullReferenceException: Object reference not set to an instance of an object.
+   at GlobalFuncs.ChangeGameSettings(String ClientName)
+2025-09-11 21:24:58.7488|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Could not find client exe file. Your client must have a .exe file to function.
+2025-09-11 21:24:58.7488|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at GlobalFuncs.GenerateDefaultClientInfo(String path)
+   at GlobalFuncs.ReadClientValues(String ClientName, Boolean initial)
+2025-09-11 21:24:58.7505|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.IO.IOException: Could not find client exe file. Your client must have a .exe file to function.
+   at GlobalFuncs.GenerateDefaultClientInfo(String path)
+   at GlobalFuncs.ReadClientValues(String ClientName, Boolean initial)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.IO.DirectoryNotFoundException: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Object reference not set to an instance of an object.
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at GlobalFuncs.ChangeGameSettings(String ClientName)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.NullReferenceException: Object reference not set to an instance of an object.
+   at GlobalFuncs.ChangeGameSettings(String ClientName)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:24:58.7863|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.IO.DirectoryNotFoundException: Could not find a part of the path 'C:\Users\abdul\Downloads\novetus-windows\clients\2009L\clientinfo.nov'.
+   at System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   at System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   at System.IO.StreamReader..ctor(String path)
+   at GlobalFuncs.LoadClientValues(ClientInfo info, String clientpath)
+   at GlobalFuncs.GetClientInfoValues(String ClientName)
+2025-09-11 21:27:38.5840|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:27:41.8572|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:27:41.8878|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:27:41.9058|INFO|GlobalFuncs|Launching Game...
+2025-09-11 21:28:14.8728|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:28:16.7718|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:28:16.8034|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:28:16.8337|INFO|GlobalFuncs|Launching Game...
+2025-09-11 21:30:12.9862|INFO|GlobalFuncs|Booting Quick Configure....
+2025-09-11 21:30:16.4076|INFO|GlobalFuncs|Ready to launch.
+2025-09-11 21:30:16.4535|INFO|GlobalFuncs|Starting Discord Rich Presence...
+2025-09-11 21:30:16.4779|INFO|GlobalFuncs|Launching Game...

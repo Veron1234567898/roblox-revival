@@ -1,0 +1,165 @@
+2025-09-12 08:29:12.2262|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:29:12.2713|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:12.2713|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:16.3831|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:29:16.3831|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:16.3831|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:20.4586|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:29:20.4586|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:20.4586|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:24.5418|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:29:24.5418|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:24.5418|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:28.6151|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:29:28.6151|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:29:28.6151|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:14.6408|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:14.6408|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:14.6408|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:18.7069|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:18.7069|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:18.7069|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:20.1610|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:20.1610|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:20.1610|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:22.8051|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:22.8051|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:22.8051|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:24.2365|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:24.2365|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:24.2365|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:26.9169|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:26.9169|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:26.9169|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:28.3106|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:28.3106|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:28.3106|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:30.9948|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:30.9948|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:30.9948|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:32.3792|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:32.3792|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:32.3792|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:36.4573|ERROR|GlobalFuncs|EXCEPTION|MESSAGE: Unable to connect to the remote server
+2025-09-12 08:31:36.4573|ERROR|GlobalFuncs|EXCEPTION|STACK TRACE:    at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
+2025-09-12 08:31:36.4573|ERROR|GlobalFuncs|EXCEPTION|ADDITIONAL INFO: System.Net.WebException: Unable to connect to the remote server ---> System.Net.Sockets.SocketException: No connection could be made because the target machine actively refused it 127.0.0.1:80
+   at System.Net.Sockets.Socket.DoConnect(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.ServicePoint.ConnectSocketInternal(Boolean connectFailure, Socket s4, Socket s6, Socket& socket, IPAddress& address, ConnectSocketState state, IAsyncResult asyncResult, Exception& exception)
+   --- End of inner exception stack trace ---
+   at System.Net.HttpWebRequest.GetResponse()
+   at GlobalFuncs.HttpGetInternal(String uri)
+   at GlobalFuncs.HttpGet(String uri)
